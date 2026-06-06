@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admissions at General Wako Gutu No.1 - Requirements and Online Application">
+  <title>Admissions | General Wako Gutu No.1 Primary and Middle School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span>Call us: <a href="tel:+251948638385">+251 948 638 385</a></span>
+      <span>|</span>
+      <span>Email: <a href="mailto:info.generalwakogutuno1primandmiddle.schoo@addislearning.edu.et">info.generalwakogutuno1primandmiddle.schoo@addislearning.edu.et</a></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">WG</div>
+        <div class="logo-text">
+          <h1>General Wako Gutu No.1</h1>
+          <p>Primary and Middle School</p>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="student-life.html">Student Life</a></li>
+          <li><a href="news-events.html">News & Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Admissions</h1>
+      <p>Join our community of learners — applications are now open</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Admission Requirements</h2>
+        <p>What you need to apply to General Wako Gutu No.1 Primary and Middle School</p>
+      </div>
+      <div class="card-grid">
+        <div class="program-card">
+          <h3>Grade 1 (New Entrants)</h3>
+          <ul>
+            <li>Child must be 7 years old by September 1</li>
+            <li>Birth certificate (original and copy)</li>
+            <li>Immunization record</li>
+            <li>Two passport-size photographs</li>
+            <li>Parent/guardian national ID</li>
+          </ul>
+        </div>
+        <div class="program-card">
+          <h3>Grades 2–8 (Transfer Students)</h3>
+          <ul>
+            <li>Previous school report card/transcript</li>
+            <li>Transfer certificate from previous school</li>
+            <li>Birth certificate (copy)</li>
+            <li>Two passport-size photographs</li>
+            <li>Parent/guardian national ID</li>
+            <li>Placement assessment may be required</li>
+          </ul>
+        </div>
+        <div class="program-card">
+          <h3>Important Dates</h3>
+          <ul>
+            <li><strong>Application Opens:</strong> March 1, 2026</li>
+            <li><strong>Application Deadline:</strong> August 15, 2026</li>
+            <li><strong>Orientation Day:</strong> September 5, 2026</li>
+            <li><strong>Classes Begin:</strong> September 8, 2026</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Online Application Form</h2>
+        <p>Fill out the form below to begin your application. Our admissions office will contact you within 5 business days.</p>
+      </div>
+      <div style="max-width: 700px; margin: 0 auto;">
+        <div id="admission-alert" class="alert alert-success"></div>
+        <form id="admission-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="student-name">Student Full Name *</label>
+              <input type="text" id="student-name" name="student-name" required placeholder="Enter student's full name">
+            </div>
+            <div class="form-group">
+              <label for="grade">Grade Applying For *</label>
+              <select id="grade" name="grade" required>
+                <option value="">Select grade</option>
+                <option value="1">Grade 1</option>
+                <option value="2">Grade 2</option>
+                <option value="3">Grade 3</option>
+                <option value="4">Grade 4</option>
+                <option value="5">Grade 5</option>
+                <option value="6">Grade 6</option>
+                <option value="7">Grade 7</option>
+                <option value="8">Grade 8</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dob">Date of Birth *</label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+              <label for="gender">Gender *</label>
+              <select id="gender" name="gender" required>
+                <option value="">Select</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="parent-name">Parent/Guardian Name *</label>
+              <input type="text" id="parent-name" name="parent-name" required placeholder="Full name">
+            </div>
+            <div class="form-group">
+              <label for="parent-phone">Phone Number *</label>
+              <input type="tel" id="parent-phone" name="parent-phone" required placeholder="+251 9XX XXX XXX">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="parent-email">Email Address</label>
+            <input type="email" id="parent-email" name="parent-email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label for="previous-school">Previous School (if applicable)</label>
+            <input type="text" id="previous-school" name="previous-school" placeholder="Name of previous school">
+          </div>
+          <div class="form-group">
+            <label for="address">Home Address *</label>
+            <textarea id="address" name="address" required placeholder="City, sub-city, woreda, house number"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" placeholder="Any special circumstances or questions"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>General Wako Gutu No.1</h4>
+          <p>Primary and Middle School dedicated to providing quality education and nurturing future leaders.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Phone: +251 948 638 385</p>
+          <p>Email: info.generalwakogutuno1primandmiddle.schoo@addislearning.edu.et</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2026 General Wako Gutu No.1 Primary and Middle School. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
